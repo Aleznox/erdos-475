@@ -1,0 +1,6 @@
+Erdos #475, t=14 coefficients (exact, via CRT over 9 primes, bound < 2^270.1)
+z=13 (exponent 0 at position 14): -33901235833923760236582587848
+z=12 (exponent 0 at position 13): -19925226375840768403280356116
+gcd = 4
+leaves per pattern = 13! = 6227020800 (156 shards of 11!)
+control k=13: coefs -18030683474081274074352, -9941447271978196514328, gcd 24 (Jung)
